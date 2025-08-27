@@ -1,0 +1,474 @@
+{
+	"info": {
+		"_postman_id": "e56b4624-c1fd-4a4b-af87-1509c63114d3",
+		"name": "localhost:5284",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47933332"
+	},
+	"item": [
+		{
+			"name": "/api/products/1",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 1,\r\n  \"name\": \"Laptop\",\r\n  \"description\": \"Gaming Laptop\",\r\n  \"price\": 1300,\r\n  \"stockQuantity\": 10,\r\n  \"category\": \"Electronics\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products/1",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products",
+						"1"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/api/products",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"Laptop\",\r\n  \"description\": \"Gaming Laptop\",\r\n  \"price\": 1200,\r\n  \"stockQuantity\": 10,\r\n  \"category\": \"Electronics\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/api/products",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"text\": \"I recently purchased this product after reading several positive reviews, and I must say, it lived up to the hype. The packaging was excellent, delivery was on time, and the setup process was surprisingly easy. The interface is intuitive and user-friendly, making it accessible even for someone who isn't very tech-savvy. I’ve been using it daily for over a week now, and the performance has been consistently smooth. However, I did notice that the battery life could be improved, and the customer support response time was a bit slow. Despite these minor issues, I’m really happy with the overall experience and would definitely recommend it to others looking for a reliable and affordable option.\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://localhost:5284/api/products",
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"url": {
+					"raw": "http://localhost:5284/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": [
+				{
+					"name": "http://localhost:5284/api/products",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "default"
+							}
+						],
+						"url": {
+							"raw": "http://localhost:5284/api/products",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5284",
+							"path": [
+								"api",
+								"products"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 27 Aug 2025 00:18:40 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Laptop\",\n        \"description\": \"Gaming Laptop\",\n        \"price\": 1300,\n        \"stockQuantity\": 10,\n        \"category\": \"Electronics\",\n        \"isActive\": false\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Laptop\",\n        \"description\": \"Gaming Laptop\",\n        \"price\": 1500,\n        \"stockQuantity\": 10,\n        \"category\": \"Electronics\",\n        \"isActive\": true\n    }\n]"
+				},
+				{
+					"name": "http://localhost:5284/api/products",
+					"originalRequest": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "Content-Type",
+								"value": "application/json",
+								"type": "default"
+							}
+						],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n        \"name\": \"smart phone\",\r\n        \"description\": \"iphone 16\",\r\n        \"price\": 999,\r\n        \"stockQuantity\": 15,\r\n        \"category\": \"Electronics\"\r\n    }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://localhost:5284/api/products",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "5284",
+							"path": [
+								"api",
+								"products"
+							]
+						}
+					},
+					"status": "OK",
+					"code": 200,
+					"_postman_previewlanguage": null,
+					"header": [
+						{
+							"key": "Content-Type",
+							"value": "application/json; charset=utf-8"
+						},
+						{
+							"key": "Date",
+							"value": "Wed, 27 Aug 2025 00:25:36 GMT"
+						},
+						{
+							"key": "Server",
+							"value": "Kestrel"
+						},
+						{
+							"key": "Transfer-Encoding",
+							"value": "chunked"
+						}
+					],
+					"cookie": [],
+					"body": "[\n    {\n        \"id\": 1,\n        \"name\": \"Laptop\",\n        \"description\": \"Gaming Laptop\",\n        \"price\": 1300,\n        \"stockQuantity\": 10,\n        \"category\": \"Electronics\",\n        \"isActive\": false\n    },\n    {\n        \"id\": 2,\n        \"name\": \"Laptop\",\n        \"description\": \"Gaming Laptop\",\n        \"price\": 1500,\n        \"stockQuantity\": 10,\n        \"category\": \"Electronics\",\n        \"isActive\": true\n    },\n    {\n        \"id\": 3,\n        \"name\": \"smart phone\",\n        \"description\": \"iphone 16\",\n        \"price\": 999,\n        \"stockQuantity\": 15,\n        \"category\": \"Electronics\",\n        \"isActive\": true\n    }\n]"
+				}
+			]
+		},
+		{
+			"name": "/api/products/2",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"id\": 3,\r\n    \"name\": \"smart phone\",\r\n    \"description\": \"iphone 16\",\r\n    \"price\": 999,\r\n    \"stockQuantity\": 20,\r\n    \"category\": \"Electronics\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products/2",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products",
+						"2"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/api/products",
+			"request": {
+				"method": "POST",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"name\": \"smart phone\",\r\n    \"description\": \"iphone 15\",\r\n    \"price\": 999,\r\n    \"stockQuantity\": 12,\r\n    \"category\": \"Electronics\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/api/products/4",
+			"request": {
+				"method": "PUT",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 4,\r\n    \"name\": \"smart phone\",\r\n    \"description\": \"iphone 15\",\r\n    \"price\": 999,\r\n    \"stockQuantity\": 16,\r\n    \"category\": \"Electronics\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products/4",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products",
+						"4"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/api/products/4",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 4,\r\n    \"name\": \"smart phone\",\r\n    \"description\": \"iphone 15\",\r\n    \"price\": 999,\r\n    \"stockQuantity\": 16,\r\n    \"category\": \"Electronics\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products/4",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products",
+						"4"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/api/products/4",
+			"request": {
+				"method": "DELETE",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 4,\r\n    \"name\": \"smart phone\",\r\n    \"description\": \"iphone 15\",\r\n    \"price\": 999,\r\n    \"stockQuantity\": 16,\r\n    \"category\": \"Electronics\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products/4",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products",
+						"4"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "/api/products",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [
+					{
+						"key": "Content-Type",
+						"value": "application/json",
+						"type": "default"
+					}
+				],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"id\": 4,\r\n    \"name\": \"smart phone\",\r\n    \"description\": \"iphone 15\",\r\n    \"price\": 999,\r\n    \"stockQuantity\": 16,\r\n    \"category\": \"Electronics\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5284/api/products",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5284",
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
